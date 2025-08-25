@@ -2,5 +2,8 @@ build:
   language: python
   python:
     version: "3.11"
+  commands:
+    - pip install -r requirements.txt
+    - python manage.py collectstatic --noinput || true
 run:
   web: gunicorn online_school.wsgi:application --bind 0.0.0.0:$PORT
