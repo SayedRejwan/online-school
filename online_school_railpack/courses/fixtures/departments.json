@@ -1,0 +1,26 @@
+[
+  {
+    "model": "courses.department",
+    "pk": 1,
+    "fields": {
+      "name": "Computer Science",
+      "slug": "computer-science"
+    }
+  },
+  {
+    "model": "courses.department",
+    "pk": 2,
+    "fields": {
+      "name": "Mathematics",
+      "slug": "mathematics"
+    }
+  },
+  {
+    "model": "courses.department",
+    "pk": 3,
+    "fields": {
+      "name": "Business",
+      "slug": "business"
+    }
+  }
+]
